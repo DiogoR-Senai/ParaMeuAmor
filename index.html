@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nosso Amor v1.0</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="tela1" class="screen active">
+      <h2>Aperte "ESPAÇO" para carregar nosso amor</h2>
+      <div class="loader-bar">
+        <div id="fill" class="loader-fill"></div>
+      </div>
+    </div>
+
+    <div id="tela2" class="screen">
+      <div class="timeline-container">
+        <div class="polaroid">
+          <img id="foto" src="" alt="Nossa Foto" />
+          <p id="legenda"></p>
+        </div>
+
+        <input type="range" id="linhaTempo" class="slider" min="0" value="0" />
+
+        <p id="instrucao" class="instrucao">
+          Arraste para navegar pela nossa história
+        </p>
+      </div>
+    </div>
+
+    <div id="tela3" class="screen">
+      <h1 class="titulo-pedido">Aceita passar o resto da vida comigo?</h1>
+      <div class="btn-container">
+        <button id="btnSim">Sim</button>
+        <button id="btnNao">Não</button>
+      </div>
+    </div>
+
+    <div id="tela4" class="screen bsod">
+      <div class="bsod-content">
+        <div class="carinha">:(</div>
+        <p>
+          Ocorreu um problema e o meu sistema operacional do coração precisou
+          ser reiniciado.
+        </p>
+        <p>
+          A presença de um amor tão grande causou um estouro de memória de
+          felicidade. Você mudou o meu mundo por completo.
+        </p>
+        <br />
+        <p class="erro-codigo">
+          Código do erro: AMOR_INCONDICIONAL_ACEITO<br />Agora já podemos ir
+          buscar as alianças. ❤️
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+  <audio id="musica" loop>
+    <source src="audio/musica.mp3" type="audio/mpeg" />
+  </audio>
+</html>
